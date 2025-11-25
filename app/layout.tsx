@@ -1,6 +1,3 @@
-// import '@/app/ui/global.css';
-// import { inter } from '@/app/ui/fonts';
-
 import { latin } from '@/app/ui/font';
 import './ui/global.css';
 
